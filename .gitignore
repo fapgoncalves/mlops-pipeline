@@ -1,0 +1,10 @@
+.env
+claude/
+.claude/
+dist/
+.venv/
+venv/
+env/
+ENV/
+mlops-util-env/
+.claude/
